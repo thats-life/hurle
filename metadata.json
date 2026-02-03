@@ -1,0 +1,5 @@
+{
+  "name": "HTML URL Extractor",
+  "description": "An application to extract all URLs from an HTML document, allowing users to select and save the desired links as a text or JSON file.",
+  "requestFramePermissions": []
+}
